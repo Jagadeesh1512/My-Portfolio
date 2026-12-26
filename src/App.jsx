@@ -18,11 +18,6 @@ export default function App() {
 
   useEffect(() => {
     const handleScroll = () => {
-      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40) {
-        setActiveSection('contact');
-        return;
-      }
-
       for (const id of sections) {
         const element = document.getElementById(id);
         if (!element) continue;
@@ -41,7 +36,7 @@ export default function App() {
   }, []);
 
   return (
-    <div className="relative min-h-screen overflow-x-clip bg-white text-slate-950">
+    <div className="relative min-h-screen overflow-hidden bg-white text-slate-950">
       <AmbientBackground />
       <Navbar activeSection={activeSection} />
       <main className="relative z-10">

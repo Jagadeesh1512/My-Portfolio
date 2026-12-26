@@ -12,7 +12,7 @@ export default function AwsJourney() {
         title="A clear roadmap from fundamentals to deployable cloud systems."
       />
 
-      <div className="relative mt-14 overflow-hidden rounded-[2rem] border border-brand-100 bg-white/[0.72] p-6 shadow-card backdrop-blur-2xl sm:p-8">
+      <div className="relative mt-14 overflow-hidden rounded-[2rem] border border-brand-100 bg-white/72 p-6 shadow-card backdrop-blur-2xl sm:p-8">
         <m.div
           initial={{ scaleX: 0 }}
           whileInView={{ scaleX: 1 }}
@@ -28,7 +28,7 @@ export default function AwsJourney() {
               whileInView={{ opacity: 1, y: 0, scale: 1 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.08 }}
-              className="relative flex min-h-32 flex-col items-center justify-center rounded-3xl border border-brand-100 bg-white/[0.82] p-4 text-center shadow-sm transition hover:-translate-y-1 hover:shadow-glow"
+              className="relative flex min-h-32 flex-col items-center justify-center rounded-3xl border border-brand-100 bg-white/82 p-4 text-center shadow-sm transition hover:-translate-y-1 hover:shadow-glow"
             >
               <div className="mb-3 flex h-11 w-11 items-center justify-center rounded-2xl bg-brand-600 text-white shadow-glow">
                 <CloudCog size={20} />

@@ -1,16 +1,23 @@
 import {
   Award,
+  Binary,
+  Bot,
   BrainCircuit,
   Cloud,
   Code2,
   Cpu,
   Database,
   Github,
+  Globe2,
   Linkedin,
   Mail,
   MapPin,
   Network,
-  Phone,
+  Rocket,
+  ShieldCheck,
+  Sparkles,
+  Trophy,
+  Zap,
 } from 'lucide-react';
 
 export const navItems = [
@@ -22,104 +29,76 @@ export const navItems = [
   { id: 'leadership', label: 'Leadership' },
 ];
 
-export const rotatingTitles = [
-  'AI Agents Builder',
-  'Python & FastAPI Developer',
-  'Computer Vision & IoT Engineer',
-  'AWS & Docker Learner',
-];
+export const rotatingTitles = ['Software Developer', 'AWS Cloud Learner', 'AI Enthusiast', 'Problem Solver'];
 
 export const stats = [
-  { label: 'Featured Projects', value: 3, suffix: '' },
-  { label: 'Offline Pytest Suite', value: 110, suffix: '' },
-  { label: 'HackDrift 2026 Runner-Up', value: 1, suffix: '' },
-  { label: 'Verified Certificates', value: 3, suffix: '' },
-];
-
-export const education = [
-  {
-    institution: 'Mohan Babu University',
-    location: 'Tirupati, Andhra Pradesh',
-    degree: 'B.Tech in Electronics and Communication Engineering',
-    score: 'CGPA: 8.73 / 10.0',
-    period: 'May 2027',
-  },
-  {
-    institution: 'Viswasai Junior College',
-    location: 'Nellore, Andhra Pradesh',
-    degree: 'Intermediate',
-    score: 'Percentage: 95.3%',
-    period: 'Mar 2023',
-  },
-  {
-    institution: 'Ratnam High School',
-    location: 'Nellore, Andhra Pradesh',
-    degree: 'SSC',
-    score: 'Percentage: 100%',
-    period: 'Jun 2021',
-  },
+  { label: 'Academic Projects', value: 3, suffix: '' },
+  { label: 'Personal Projects', value: 3, suffix: '' },
+  { label: 'Hackathon Achievement', value: 1, suffix: '' },
+  { label: 'Technical Skills', value: 10, suffix: '+' },
 ];
 
 export const skillGroups = [
   {
-    title: 'AI & Machine Learning',
-    icon: BrainCircuit,
-    skills: [
-      { name: 'AI Agents (smolagents, ReAct)', level: 86 },
-      { name: 'Custom @tool Creation', level: 84 },
-      { name: 'MediaPipe FaceLandmarker', level: 82 },
-      { name: 'Python', level: 88 },
-      { name: 'OOP & Problem Solving', level: 82 },
-    ],
-  },
-  {
-    title: 'Backend, Cloud & Data',
-    icon: Cloud,
-    skills: [
-      { name: 'FastAPI & REST APIs', level: 84 },
-      { name: 'SQL (PostgreSQL & SQLite)', level: 80 },
-      { name: 'AWS Fundamentals', level: 74 },
-      { name: 'Docker', level: 76 },
-      { name: 'Automated Testing (pytest)', level: 80 },
-    ],
-  },
-  {
-    title: 'Web & Developer Tools',
+    title: 'Programming Skills',
     icon: Code2,
     skills: [
-      { name: 'HTML5 & CSS3', level: 86 },
-      { name: 'Git & GitHub', level: 84 },
-      { name: 'Postman', level: 78 },
-      { name: 'VS Code', level: 88 },
-      { name: 'IoT Simulation (Wokwi ESP32)', level: 78 },
+      { name: 'Python', level: 82 },
+      { name: 'Data Structures & Algorithms', level: 74 },
+      { name: 'HTML', level: 88 },
+      { name: 'CSS', level: 84 },
+      { name: 'SQL', level: 72 },
+    ],
+  },
+  {
+    title: 'Tools',
+    icon: Database,
+    skills: [
+      { name: 'MATLAB', level: 76 },
+      { name: 'Git', level: 80 },
+      { name: 'GitHub', level: 84 },
+      { name: 'Postman', level: 70 },
+      { name: 'PostgreSQL', level: 68 },
+    ],
+  },
+  {
+    title: 'Cloud Learning',
+    icon: Cloud,
+    skills: [
+
+      { name: 'EC2', level: 72 },
+      { name: 'IAM', level: 72 },
+      { name: 'VPC', level: 68 },
+      { name: 'S3', level: 76 },
+      { name: 'Security Groups', level: 70 },
     ],
   },
 ];
 
 export const projects = [
   {
-    title: 'Safe SQL & Data Analyst Agent',
-    description:
-      'Natural-language SQL analyst built with Hugging Face smolagents (ToolCallingAgent) and custom @tool functions to generate audited SQL, table previews, and interactive Plotly charts over a 3,590-row demo database or uploaded .db files, backed by two-layer sqlglot read-only guardrails, multi-LLM fallback routing, /guardrail-test, non-root Docker, and 110 offline pytest tests.',
-    goal: 'Two-layer read-only guardrails with PII redaction, timeouts, and 110 offline pytest tests.',
-    tech: ['Python', 'FastAPI', 'smolagents', 'sqlglot', 'SQLite', 'PostgreSQL', 'Plotly.js', 'pytest', 'Docker'],
-    icon: Database,
-  },
-  {
     title: 'Driver Drowsiness Detection System',
     description:
-      'Real-time driver fatigue monitoring app running MediaPipe FaceLandmarker in the browser to compute EAR and rolling PERCLOS while filtering normal blinks, combined with gaze contrast checks, head-pose tracking, fire detection, instant browser alerts, live Geolocation API tracking, and a FastAPI + SQLite emergency dispatch backend.',
-    goal: 'Secured Runner-Up at HackDrift 2026 for real-time computer vision and safety architecture.',
-    tech: ['MediaPipe FaceLandmarker', 'React', 'TypeScript', 'Python', 'FastAPI', 'SQLite'],
+      'A real-time safety system using React, MediaPipe FaceMesh, EAR-based detection, PERCLOS monitoring, alerts, dashboard telemetry, and geolocation tracking.',
+    goal: 'Improve driver safety through intelligent monitoring.',
+    tech: ['React', 'MediaPipe', 'Computer Vision', 'JavaScript'],
     icon: BrainCircuit,
   },
   {
-    title: 'Decentralized Solar P2P Microgrid Platform',
+    title: 'Ultrasonic Pest Repeller in Home',
     description:
-      'Peer-to-peer solar energy sharing platform enabling neighborhood homes to trade surplus rooftop solar power using a FastAPI backend, React dashboard, Wokwi ESP32 simulation, a shared 25 kWh community battery buffer, and automatic grid islanding to maintain local power during utility blackouts.',
-    goal: 'Mid-market tariff ($0.13/kWh) modeling +116% higher seller revenue and 35% lower buyer costs.',
-    tech: ['Python', 'FastAPI', 'React', 'Tailwind', 'Wokwi ESP32'],
+      'An Arduino-based eco-friendly pest control prototype with HC-SR04 sensing, piezo buzzer output, distance-based activation, and automated detection.',
+    goal: 'Build practical embedded systems for everyday environments.',
+    tech: ['Arduino', 'Embedded Systems', 'Sensors', 'Electronics'],
     icon: Cpu,
+  },
+  {
+    title: 'Smart Recycling Bin System',
+    description:
+      'An IoT recycling platform with ESP32, ultrasonic sensors, QR scanning, GPS tracking, React dashboards, Convex data flows, fill monitoring, and smart alerts.',
+    goal: 'Make waste management measurable, connected, and responsive.',
+    tech: ['ESP32', 'React', 'Convex', 'GPS', 'IoT'],
+    icon: Bot,
   },
 ];
 
@@ -129,36 +108,25 @@ export const leadershipItems = [
   {
     role: 'Student Coordinator - AWS Cloud Builder',
     description:
-      'Coordinated technical sessions, hands-on workshops, and community events; collaborated with faculty and industry mentors from AWS to promote cloud computing awareness and architecture fundamentals.',
+      'Organized technical workshops, conducted cloud sessions, coordinated engineering events, and promoted AWS learning initiatives.',
     icon: Network,
   },
 ];
 
-export const certificates = [
-  {
-    title: 'HuggingFace AI Agents',
-    issuer: 'Hugging Face',
-    detail: 'Completed Fundamentals & smolagents (ReAct loop, CodeAgents, and custom @tool creation).',
-    icon: Award,
-  },
-  {
-    title: 'Introduction to Design Thinking',
-    issuer: 'IUCEE Foundation & Purdue University, USA',
-    detail: 'Human-centered problem framing, ideation, and iterative prototyping.',
-    icon: Award,
-  },
-  {
-    title: 'STEP English Language Proficiency',
-    issuer: 'The Hindu Group',
-    detail: 'Certified proficiency in professional English communication.',
-    icon: Award,
-  },
+export const contactLinks = [
+  { label: 'Gmail', href: 'mailto:ivjagadeesh2006@gmail.com', icon: Mail },
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/venkata-jagadeesh-ippagunta-0b2635327', icon: Linkedin },
+  { label: 'GitHub', href: 'https://github.com/Jagadeesh1512', icon: Github },
+  { label: 'India', href: '#contact', icon: MapPin },
 ];
 
-export const contactLinks = [
-  { label: 'ivjagadeesh2006@gmail.com', href: 'mailto:ivjagadeesh2006@gmail.com', icon: Mail },
-  { label: '+91 7207533150', href: 'tel:+917207533150', icon: Phone },
-  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/ivjagadeesh', icon: Linkedin },
-  { label: 'GitHub', href: 'https://github.com/Jagadeesh1512', icon: Github },
-  { label: 'Nellore, Andhra Pradesh', href: null, icon: MapPin },
+export const heroSignals = [
+  { label: 'Cloud', icon: Cloud },
+  { label: 'AWS', icon: Globe2 },
+  { label: 'AI', icon: Binary },
+  { label: 'Secure', icon: ShieldCheck },
+  { label: 'Launch', icon: Rocket },
+  { label: 'Impact', icon: Zap },
+  { label: 'Award', icon: Award },
+  { label: 'Trophy', icon: Trophy },
 ];
