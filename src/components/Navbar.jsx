@@ -25,8 +25,12 @@ export function Navbar({ activeSection }) {
           scrolled ? 'border-blue-200 bg-gradient-to-r from-blue-100 via-blue-50 to-blue-100 shadow-card' : 'border-blue-200 bg-gradient-to-r from-blue-100 via-blue-50 to-blue-100'
         }`}
       >
-        <button onClick={() => navigate('home')} className="text-lg font-black tracking-tight -ml-3 text-brand-600">
-          Ippaguta Venkata Jagadeesh
+        <button
+          onClick={() => navigate('home')}
+          className="inline-flex min-h-[44px] items-center px-2 text-left text-sm font-black leading-tight tracking-tight text-brand-600 sm:text-base lg:text-lg"
+        >
+          <span className="sm:hidden">IVJ</span>
+          <span className="hidden sm:inline">Ippagunta Venkata Jagadeesh</span>
         </button>
 
         <div className="hidden items-center gap-1 lg:flex">

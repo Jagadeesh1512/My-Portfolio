@@ -8,11 +8,17 @@ export function useCountUp(target) {
     const element = ref.current;
     if (!element) return undefined;
 
+    const prefersReduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+    if (prefersReduced) {
+      setValue(target);
+      return undefined;
+    }
+
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (!entry.isIntersecting) return;
         const start = performance.now();
-        const duration = 1100;
+        const duration = 600;
 
         const frame = (time) => {
           const progress = Math.min((time - start) / duration, 1);
